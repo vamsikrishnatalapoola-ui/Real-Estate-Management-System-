@@ -39,9 +39,8 @@ http://localhost/real_estate/
 
 | Role   | Username | Password |
 |--------|----------|----------|
-| Admin  | admin    | (MD5 stored — use phpMyAdmin to reset) |
-| Client | ajay     | admin123      |
-| Client | asdf     | 1234     |
+| Admin  | admin    | admin123 |
+| Client | ajay     | 123      |
 
 New accounts can be created via the **Register** page.
 
