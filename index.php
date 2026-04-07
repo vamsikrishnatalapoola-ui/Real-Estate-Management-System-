@@ -35,12 +35,6 @@ if (isset($_SESSION['user'])) {
     <div class="auth-switch">
       Don't have an account? <a href="register.php">Register here</a>
     </div>
-
-    <div class="demo-hint">
-      <strong>Demo Credentials:</strong><br>
-      Admin &mdash; username: <code>admin</code><br>
-      Client &mdash; username: <code>ajay</code> / password: <code>123</code>
-    </div>
   </div>
 </div>
 
